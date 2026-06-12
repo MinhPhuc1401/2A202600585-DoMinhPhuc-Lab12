@@ -73,6 +73,7 @@ railway login
 railway init
 railway variables set OPENAI_API_KEY=sk-...
 railway variables set AGENT_API_KEY=your-secret-key
+railway variables set JWT_SECRET=your-jwt-secret
 railway up
 
 # Nhận public URL!
